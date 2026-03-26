@@ -18,5 +18,6 @@ public class RoomService {
     }
 
     public List<Room> postRooms(List<Room> rooms) {
+        return repository.saveAll(rooms);
     }
 }
